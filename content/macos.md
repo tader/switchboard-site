@@ -10,10 +10,11 @@ The menu bar app manages a local Switchboard server. You need **macOS 14 or late
 
 ## Download the app
 
-Open the [macOS releases](https://github.com/tader/switchboard-macos/releases/latest). Release **0.6.1** provides signed and notarized ZIPs:
+<p><a class="button primary" href="https://github.com/tader/switchboard-macos/releases/latest">Download the latest macOS release</a></p>
 
-- [Apple Silicon (arm64)](https://github.com/tader/switchboard-macos/releases/download/switchboard-macos-v0.6.1/Switchboard-0.6.1-arm64.zip)
-- [Intel (x86_64)](https://github.com/tader/switchboard-macos/releases/download/switchboard-macos-v0.6.1/Switchboard-0.6.1-x86_64.zip)
+GitHub resolves this stable link to the latest published release when you open it; routine releases need no website rebuild. Under **Assets**, choose the ZIP for **Apple Silicon (arm64)** or **Intel (x86_64)**. In Apple menu → About This Mac, “Chip” identifies Apple Silicon and “Processor” identifies Intel.
+
+Packaging checked with release **0.6.1**: `Switchboard-0.6.1-arm64.zip` and `Switchboard-0.6.1-x86_64.zip`, both signed and notarized. New releases change the version in the filename; follow their release notes if packaging or system requirements change.
 
 Extract the ZIP, move **Switchboard.app** to Applications, and open it. Use the published release ZIP rather than an unsigned development artifact.
 

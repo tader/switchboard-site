@@ -10,10 +10,11 @@ You need **Windows 11**, on x64 or ARM64. The tray app downloads a prepared serv
 
 ## Download the installer
 
-[Windows release 0.4.1](https://github.com/tader/switchboard-windows/releases/tag/v0.4.1) includes:
+<p><a class="button primary" href="https://github.com/tader/switchboard-windows/releases/latest">Download the latest Windows release</a></p>
 
-- [x64 installer](https://github.com/tader/switchboard-windows/releases/download/v0.4.1/Switchboard-0.4.1-win-x64-unsigned-Setup.exe)
-- [ARM64 installer](https://github.com/tader/switchboard-windows/releases/download/v0.4.1/Switchboard-0.4.1-win-arm64-unsigned-Setup.exe)
+GitHub resolves this stable link to the latest published release when you open it; routine releases need no website rebuild. Check **Settings → System → About → System type**. Under the release's **Assets**, choose the **x64** installer for an x64-based PC or **ARM64** for an ARM-based PC, ending in `Setup.exe`.
+
+Packaging checked with release **0.4.1**: `Switchboard-0.4.1-win-x64-unsigned-Setup.exe` and `Switchboard-0.4.1-win-arm64-unsigned-Setup.exe`. New releases change the version in these filenames; follow their release notes if packaging or system requirements change.
 
 These public installers are **unsigned**. Windows may show an unknown-publisher warning, and organizational policy may block them. Confirm the source and follow your organization’s software policy. The release also offers portable ZIPs.
 

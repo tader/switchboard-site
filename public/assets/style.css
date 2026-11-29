@@ -328,6 +328,40 @@ figcaption a {
   max-width: 28rem;
   color: var(--muted);
 }
+.peering-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  gap: 4rem;
+  align-items: center;
+  padding-top: 5rem;
+}
+.peering-section > div { min-width: 0; }
+.peering-section p { color: var(--muted); }
+.peer-diagram {
+  padding: 1.75rem 2rem;
+  background: #f0effa;
+  border: 1px solid #dedbea;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+.peer-diagram ol {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+.peer-diagram li { padding-left: 0.5rem; }
+.peer-diagram li + li { margin-top: 1.25rem; }
+.peer-diagram li::marker { color: var(--accent); font-weight: 650; }
+.peer-diagram strong, .peer-diagram span, .peer-diagram small { display: block; }
+.peer-diagram small { color: var(--muted); font-size: 0.82rem; margin-top: 0.3rem; }
+.peer-diagram > p { font-size: 0.82rem; margin: 1.5rem 0 0; border-top: 1px solid #d0cbdf; padding-top: 1rem; }
+@media (max-width: 64rem) {
+  .peering-section { gap: 2rem; grid-template-columns: 1fr; }
+}
+@media (max-width: 44rem) {
+  .peering-section { padding-top: 3rem; }
+  .peer-diagram { padding: min(1.25rem, 5vw); }
+  .peer-diagram li { padding-left: 0.25rem; }
+}
 .section {
   padding-block: 4rem;
 }
@@ -478,6 +512,7 @@ footer > a {
 .docs-layout article {
   min-width: 0;
   max-width: 68ch;
+  overflow-wrap: anywhere;
 }
 .doc-reader {
   min-width: 0;
