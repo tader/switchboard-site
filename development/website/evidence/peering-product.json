@@ -1,0 +1,30 @@
+{
+  "core": "0.17.1 at 8016a75 (application tree equals main 9645828)",
+  "fixture": "credential-provider-test 1.0.0",
+  "protocol": 3,
+  "flow": "two real isolated localhost core instances; local synthetic HTTP upstream; no Microsoft account",
+  "passed": [
+    "online pairing",
+    "ordinary share does not enable credential transfer",
+    "unauthorized receiving user cannot select or consume source",
+    "explicit additional grant enables source",
+    "direct local-consumer HTTP read",
+    "audience-specific projection",
+    "forced fixture renewal while online",
+    "forced fixture renewal after upstream 401 while peer disconnected",
+    "raw source token unavailable",
+    "cached read while peer disabled",
+    "cached encrypted credential survives destination restart",
+    "delivered revoke blocks unexpired cached credential",
+    "activity has no fixture secrets",
+    "real Sharing and peer source-selector screenshots"
+  ],
+  "notTested": [
+    "Microsoft browser/MFA sign-in",
+    "live demo mailbox read",
+    "real Microsoft cached HTTP renewal offline",
+    "provider-required reauthentication",
+    "provider session revocation",
+    "public HTTPS/WebSocket reverse proxy"
+  ]
+}

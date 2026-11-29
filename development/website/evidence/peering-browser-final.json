@@ -1,0 +1,116 @@
+{
+  "samples": [
+    {
+      "width": 320,
+      "route": "",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "docs/install/macos/",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "docs/peering/",
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "route": "docs/install/windows/",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "docs/install/macos/",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "docs/peering/",
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "route": "docs/install/windows/",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "docs/install/macos/",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "docs/peering/",
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "route": "docs/install/windows/",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "docs/install/macos/",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "docs/peering/",
+      "overflow": false
+    },
+    {
+      "width": 1024,
+      "route": "docs/install/windows/",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "docs/install/macos/",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "docs/peering/",
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "route": "docs/install/windows/",
+      "overflow": false
+    }
+  ],
+  "axe": "8 page/width audits passed",
+  "interactions": "search, clear, URL reload, copy, keyboard menu, skip link, complete docs path, 200% text/spacing, 404 passed",
+  "browser": "158.0.8127.88",
+  "base": "/switchboard-site/",
+  "peeringInteractions": [
+    "home Set up peering \u2192 guide",
+    "mobile contents keyboard opening, visible focus and anchor activation",
+    "mobile Documentation disclosure and current Peering navigation",
+    "latest-release CTA destinations and visible keyboard focus on both desktop guides",
+    "skip link activation to main",
+    "320px 200% text with expanded line, letter, word and paragraph spacing on home, peering and both desktop guides"
+  ]
+}
