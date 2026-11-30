@@ -1,0 +1,669 @@
+{
+  "browser": "158.0.8127.88",
+  "samples": [
+    {
+      "mount": "/",
+      "width": 390,
+      "route": "",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 390,
+      "route": "plugins/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 390,
+      "route": "docs/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 390,
+      "route": "docs/getting-started/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 390,
+      "route": "docs/authoring/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 390,
+      "route": "docs/install/docker-compose/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 390,
+      "route": "docs/github/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 390,
+      "route": "docs/install/macos/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 390,
+      "route": "docs/mcp/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 390,
+      "route": "docs/peering/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 390,
+      "route": "docs/install/source/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 390,
+      "route": "docs/install/windows/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 390,
+      "route": "license/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": "",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": "plugins/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": "docs/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": "docs/getting-started/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": "docs/authoring/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": "docs/install/docker-compose/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": "docs/github/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": "docs/install/macos/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": "docs/mcp/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": "docs/peering/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": "docs/install/source/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": "docs/install/windows/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": "license/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": "",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": "plugins/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": "docs/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": "docs/getting-started/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": "docs/authoring/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": "docs/install/docker-compose/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": "docs/github/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": "docs/install/macos/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": "docs/mcp/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": "docs/peering/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": "docs/install/source/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": "docs/install/windows/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": "license/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": "",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": "plugins/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": "docs/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": "docs/getting-started/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": "docs/authoring/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": "docs/install/docker-compose/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": "docs/github/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": "docs/install/macos/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": "docs/mcp/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": "docs/peering/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": "docs/install/source/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": "docs/install/windows/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": "license/",
+      "status": 200,
+      "stylesApplied": true,
+      "imagesDecoded": true,
+      "overflow": false
+    }
+  ],
+  "audits": [
+    {
+      "mount": "/",
+      "width": 390,
+      "route": ""
+    },
+    {
+      "mount": "/",
+      "width": 390,
+      "route": "docs/peering/"
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": ""
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "route": "docs/peering/"
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": ""
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "route": "docs/peering/"
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": ""
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "route": "docs/peering/"
+    }
+  ],
+  "journeys": [
+    {
+      "mount": "/",
+      "width": 390,
+      "passed": "skip, home→peering, keyboard contents and fragment, deep desktop guides, evergreen CTAs, breadcrumb→docs→home"
+    },
+    {
+      "mount": "/",
+      "width": 1440,
+      "passed": "skip, home→peering, keyboard contents and fragment, deep desktop guides, evergreen CTAs, breadcrumb→docs→home"
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 390,
+      "passed": "skip, home→peering, keyboard contents and fragment, deep desktop guides, evergreen CTAs, breadcrumb→docs→home"
+    },
+    {
+      "mount": "/switchboard-site/",
+      "width": 1440,
+      "passed": "skip, home→peering, keyboard contents and fragment, deep desktop guides, evergreen CTAs, breadcrumb→docs→home"
+    }
+  ],
+  "scriptErrors": [],
+  "artifactUnchanged": true,
+  "files": [
+    [
+      ".nojekyll",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ],
+    [
+      "404.html",
+      "4f2f2c92fb6309882f8b09de782db0e5489449d2a4c84b8e044836bd080be4b1"
+    ],
+    [
+      "assets/community-mobile.png",
+      "905ef50f1e42a1ba7098e05310315fcdf2fa1371ab97f51112791f31e045e4c0"
+    ],
+    [
+      "assets/community.png",
+      "0479a048df3ce992062708ba015c81e59ce66be1746f669af0aa7374306017c8"
+    ],
+    [
+      "assets/connections-mobile.png",
+      "8f5053ce45a7a8bf9969f9505d139d62176171fcc08094f920892c1bff13b7cf"
+    ],
+    [
+      "assets/connections.png",
+      "db939764bed25eb1aa6e0f294cea0cf8b90ae9ed36fd246861987cb74af2b125"
+    ],
+    [
+      "assets/console.png",
+      "880d1834acbc80ece0f08ba16f0742b01a410b9924315785d9043a112d85b635"
+    ],
+    [
+      "assets/favicon.svg",
+      "930114985bbfed1903cf245f749b8b30996d789f8053a37455c273328a901144"
+    ],
+    [
+      "assets/github-rate-limit.png",
+      "abebe512cce5b032182e26d523fddab593388481b1f2c8b737eb1db473576cd2"
+    ],
+    [
+      "assets/peer-sharing-mobile.png",
+      "61b8b7d9a84fa6609ed7c0c08341266145030bd73df54c35c800bd7ed4dffeb5"
+    ],
+    [
+      "assets/peer-sharing.png",
+      "2edb94effbe9441fbec2f2150851ef32c9e8aaba87fe31042450585d1732eed5"
+    ],
+    [
+      "assets/peer-source-mobile.png",
+      "a9c12ff35122e99541a221733bc7a57f236960af6db6942f659b892e5c071743"
+    ],
+    [
+      "assets/peer-source.png",
+      "ddfa0171e159556e270d37d7b821b03dcb1c277be675a0902bd21fbb82f24315"
+    ],
+    [
+      "assets/site.js",
+      "b16e60be77a97e469a2334badf4458605307a19e1a218c9092253c633ccafecf"
+    ],
+    [
+      "assets/style.css",
+      "2c48f1edb63b13d53a5e6d9de9d9669a2624de68eec0dea12b319a2f8535c627"
+    ],
+    [
+      "build.json",
+      "9f7539e9f03b527b07de20d25b16543cef14c7189d11692ddc486f47830ccaa5"
+    ],
+    [
+      "docs/authoring/index.html",
+      "44c5db2b7ec183ce003edaf1358e1462d79e9f25a6124a24fec5753f8fe32f01"
+    ],
+    [
+      "docs/getting-started/index.html",
+      "2b333f0732463cbc703a3e31bc213a1d61b0d2a48bd5519bd37995d201a957ba"
+    ],
+    [
+      "docs/github/index.html",
+      "baa6c88b328debe7961547d5f0a15bf757641efd3357ba2fc9b8d5dca2f88d14"
+    ],
+    [
+      "docs/index.html",
+      "cae131b86916d647d94703348de6817999460d02b8d8a583c9864309208eb920"
+    ],
+    [
+      "docs/install/docker-compose/index.html",
+      "6973be03810ef19f671f9a60acdd4052d3378aaa22c312aea4bbdaaee69a52b4"
+    ],
+    [
+      "docs/install/macos/index.html",
+      "683d37cbb57984512293b9a6c6c7af05c785950adbdd718fc56519fc63b739e2"
+    ],
+    [
+      "docs/install/source/index.html",
+      "49193adc9442e37b76dd1ccfc17cad15ac74ed5c81cfe96d64c2330de0549777"
+    ],
+    [
+      "docs/install/windows/index.html",
+      "7aad5ae3adcd492c90bd8a4e16b894140bf393e2f4afb773775c38130d65f103"
+    ],
+    [
+      "docs/mcp/index.html",
+      "f16576adb3d0bda86871d5ca167c2915a41231934238b25a320abad95c99a20a"
+    ],
+    [
+      "docs/peering/index.html",
+      "db8e0e42c03c4a04a42be9bd809da6fa8619799347f756f8c877f77505b4eab2"
+    ],
+    [
+      "index.html",
+      "caa85f904117021c3c8f932ea134285e16be9712d955f5b0287b1d0bca1d0414"
+    ],
+    [
+      "license.txt",
+      "d36fb60a64e0491e627599829ad59a5a8f8c76d4930793afade27424abf2d910"
+    ],
+    [
+      "license/index.html",
+      "bd3214c2f4b6c8294844ad748ae8721d3daba09d25df02ac8783c558c55ffc3b"
+    ],
+    [
+      "plugins/index.html",
+      "9dabf50e4fee7d69a411003dadb27484d018071bee142ed3609a182949e84ba8"
+    ],
+    [
+      "robots.txt",
+      "d3a6ce80bd116ceac30a61748fb26c2c3352a253060589be7bd27c67f2ee5e33"
+    ],
+    [
+      "sitemap.xml",
+      "a419e049869d2372ec6987bb395bc56e3d9049e191df1a9813c62f47cc6f2051"
+    ]
+  ]
+}

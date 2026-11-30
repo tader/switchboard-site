@@ -2,7 +2,9 @@ import http from "node:http";
 import path from "node:path";
 import { readFile } from "node:fs/promises";
 const root = path.resolve(import.meta.dirname, "../dist");
-const { base } = JSON.parse(await readFile(path.join(root, "build.json")));
+const { base: canonicalBase } = JSON.parse(await readFile(path.join(root, "build.json")));
+const base = process.env.PREVIEW_BASE_PATH || canonicalBase;
+if (!/^\/(?:[A-Za-z0-9_-]+\/)*$/.test(base)) throw Error("PREVIEW_BASE_PATH needs leading and trailing slashes");
 const mime = {
   ".html": "text/html; charset=utf-8",
   ".css": "text/css",
