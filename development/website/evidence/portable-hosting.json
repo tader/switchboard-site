@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-11-30T08:35:21.426Z",
+  "pages": {
+    "url": "https://api.github.com/repos/tader/switchboard-site/pages",
+    "status": null,
+    "cname": "swibo.app",
+    "custom_404": false,
+    "html_url": "http://swibo.app/",
+    "build_type": "workflow",
+    "source": {
+      "branch": "main",
+      "path": "/"
+    },
+    "public": true,
+    "protected_domain_state": null,
+    "pending_domain_unverified_at": null,
+    "https_enforced": false
+  },
+  "requests": [
+    {
+      "url": "https://tader.github.io/switchboard-site/",
+      "status": 301,
+      "location": "http://swibo.app/",
+      "finalUrl": "https://tader.github.io/switchboard-site/"
+    },
+    {
+      "url": "https://tader.github.io/switchboard-site/docs/peering/",
+      "status": 301,
+      "location": "http://swibo.app/docs/peering/",
+      "finalUrl": "https://tader.github.io/switchboard-site/docs/peering/"
+    },
+    {
+      "url": "http://swibo.app/",
+      "status": 200,
+      "location": null,
+      "finalUrl": "http://swibo.app/"
+    },
+    {
+      "url": "http://swibo.app/docs/peering/",
+      "status": 404,
+      "location": null,
+      "finalUrl": "http://swibo.app/docs/peering/"
+    },
+    {
+      "url": "https://swibo.app/",
+      "error": "fetch failed",
+      "code": "ERR_TLS_CERT_ALTNAME_INVALID",
+      "reason": "Host: swibo.app. is not in the cert's altnames: DNS:*.github.com, DNS:*.github.io, DNS:*.githubusercontent.com, DNS:github.com, DNS:github.io, DNS:githubusercontent.com"
+    },
+    {
+      "url": "https://github.com/tader/switchboard-macos/releases/latest",
+      "status": 200,
+      "location": null,
+      "finalUrl": "https://github.com/tader/switchboard-macos/releases/tag/switchboard-macos-v0.6.1"
+    },
+    {
+      "url": "https://github.com/tader/switchboard-windows/releases/latest",
+      "status": 200,
+      "location": null,
+      "finalUrl": "https://github.com/tader/switchboard-windows/releases/tag/v0.4.1"
+    }
+  ]
+}

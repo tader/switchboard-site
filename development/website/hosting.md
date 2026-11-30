@@ -1,5 +1,13 @@
 # Separate repository: publish after migration review
 
+## Dual-mount follow-up — 30 November 2026
+
+Thomas now requires one artifact to work at both `/switchboard-site/` and the `swibo.app` root. Internal URLs are generated relative to each page. CI builds once, checks that artifact against both mounts, and uploads it without rebuilding. `SITE_ORIGIN` and `SITE_BASE_PATH` select absolute canonical/sitemap/robots metadata only. Use `PREVIEW_BASE_PATH` to test a different mount without modifying the artifact.
+
+Pages currently has `swibo.app` configured and HTTPS enforcement disabled. Live checks on 30 November found that the GitHub project homepage redirects with 301 to `http://swibo.app/`; a nested peering URL redirects to `http://swibo.app/docs/peering/`, preserving its route while stripping the repository prefix. The custom-domain HTTP homepage serves the previous deployment; the peering guide is still 404 because the merged update has not been published. HTTPS currently fails certificate hostname validation (`ERR_TLS_CERT_ALTNAME_INVALID`, certificate does not cover `swibo.app`), rather than providing a working HTTPS site. The GitHub project URL is a redirect entry point while this custom domain is configured, not an independently served copy.
+
+This URL portability fix changes no DNS, Pages settings or production deployment. Independent review and a separate reviewed publication remain required. Before launch, Mika must coordinate a valid custom-domain certificate and HTTPS enforcement, choose the preferred HTTPS canonical origin/base, and verify the actual public redirect chain, homepage, deep guides and assets. A portable artifact alone cannot repair TLS or stop GitHub's custom-domain redirect. See `portable-verification.md` and its evidence for the current checks. Earlier migration steps below record the original default-project publication procedure.
+
 The public site now lives in `tader/switchboard-site`, independently of core. Production is `https://tader.github.io/switchboard-site/`, with origin `https://tader.github.io` and base path `/switchboard-site/`. Thomas requested the separate repository after the reviewed core PR had merged. No website deployment was dispatched from core; its briefly enabled Pages configuration has been disabled.
 
 Mika coordinates focused independent review of the migration PR and core cleanup PR before publication. Both repositories remain unpublished during that review.

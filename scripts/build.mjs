@@ -2,6 +2,7 @@ import { readFile, writeFile, mkdir, rm, cp, readdir } from "node:fs/promises";
 import { marked } from "marked";
 import { validateCatalog, sourceUrl } from "./catalog.mjs";
 import path from "node:path";
+import { pageRelativeHtml } from "./urls.mjs";
 const root = path.resolve(import.meta.dirname, "..");
 const dist = path.join(root, "dist");
 const esc = (s) =>
@@ -25,7 +26,7 @@ if (
 const base = process.env.SITE_BASE_PATH || "/switchboard-site/";
 if (!/^\/(?:[A-Za-z0-9_-]+\/)*$/.test(base))
   throw Error("SITE_BASE_PATH needs leading and trailing slashes");
-const url = (p) => base + p.replace(/^\//, "");
+const url = (p) => "/" + p.replace(/^\//, "");
 const catalog = JSON.parse(
   await readFile(path.join(root, "data/catalog.json")),
 );
@@ -60,7 +61,7 @@ const header = (current) =>
   `<a class="skip" href="#main">Skip to content</a><header class="header"><a class="brand" href="${url("")}"><span class="mark" aria-hidden="true">s·b</span>Switchboard</a><nav class="desktop-nav" aria-label="Main">${nav.map(([a, b]) => link(a, b, current)).join("")}<a href="https://github.com/tader/switchboard">Source code</a></nav><details class="mobile-nav"><summary>Menu</summary><nav aria-label="Mobile">${nav.map(([a, b]) => link(a, b, current)).join("")}<a href="https://github.com/tader/switchboard">Source code</a></nav></details></header>`;
 const footer = `<footer><a class="brand" href="${url("")}">Switchboard</a><p>Self-hosted only. Run it on infrastructure you control.</p><a href="${url("license/")}">MIT license</a><a href="https://github.com/tader/switchboard">View the source</a><a href="https://github.com/tader/switchboard/issues">Report an issue</a></footer>`;
 const shell = (title, description, route, body) =>
-  `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} · Switchboard</title><meta name="description" content="${esc(description)}"><meta property="og:title" content="${esc(title)} · Switchboard"><meta property="og:description" content="${esc(description)}"><meta property="og:type" content="website"><link rel="canonical" href="${origin.origin}${url(route)}"><link rel="icon" href="${url("assets/favicon.svg")}" type="image/svg+xml"><link rel="stylesheet" href="${url("assets/style.css")}"><script src="${url("assets/site.js")}" defer></script></head><body>${header(route)}${body}${footer}</body></html>`;
+  `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} · Switchboard</title><meta name="description" content="${esc(description)}"><meta property="og:title" content="${esc(title)} · Switchboard"><meta property="og:description" content="${esc(description)}"><meta property="og:type" content="website"><link rel="canonical" href="${origin.origin}${base}${route}"><link rel="icon" href="${url("assets/favicon.svg")}" type="image/svg+xml"><link rel="stylesheet" href="${url("assets/style.css")}"><script src="${url("assets/site.js")}" defer></script></head><body>${header(route)}${body}${footer}</body></html>`;
 const figure = (name, alt, caption) =>
   `<figure><a href="${url(`assets/${name}.png`)}" aria-label="Open full-size screenshot: ${esc(alt)}"><picture>${name === "connections" ? `<source media="(max-width: 44rem)" srcset="${url("assets/connections-mobile.png")}" width="390" height="460">` : ""}<img src="${url(`assets/${name}.png`)}" width="${name === "connections" ? 1216 : 895}" height="${name === "connections" ? 400 : 600}" alt="${esc(alt)}" loading="lazy"></picture></a><figcaption>${caption} <a href="${url(`assets/${name}.png`)}">View full size</a></figcaption></figure>`;
 const installs = () =>
@@ -112,7 +113,7 @@ async function page(route, title, description, body) {
       ? path.join(dist, route)
       : path.join(dist, route, "index.html");
   await mkdir(path.dirname(file), { recursive: true });
-  await writeFile(file, shell(title, description, route, body));
+  await writeFile(file, pageRelativeHtml(shell(title, description, route, body), route));
   if (route !== "404.html") routes.push(route);
 }
 await page(
@@ -182,10 +183,6 @@ for (const filename of (await readdir(path.join(root, "content"))).filter((n) =>
     return `<h${depth} id="${id}">${label}</h${depth}>`;
   };
   let html = marked.parse(markdown, { renderer });
-  html = html
-    .replaceAll('href="/', 'href="' + base)
-    .replaceAll('src="/', 'src="' + base)
-    .replaceAll('srcset="/', 'srcset="' + base);
   const toc = `<aside class="toc"><details><summary>On this page</summary><nav aria-label="On this page">${headings.map(([id, label]) => `<a href="#${id}">${label}</a>`).join("")}</nav></details></aside>`;
   await page(
     fields.route,
@@ -217,7 +214,7 @@ await page(
 );
 await writeFile(
   path.join(dist, "sitemap.xml"),
-  `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${routes.map((r) => `<url><loc>${esc(origin.origin + url(r))}</loc></url>`).join("")}</urlset>`,
+  `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${routes.map((r) => `<url><loc>${esc(origin.origin + base + r)}</loc></url>`).join("")}</urlset>`,
 );
 await writeFile(
   path.join(dist, "robots.txt"),
@@ -238,4 +235,4 @@ await writeFile(
     2,
   ),
 );
-console.log(`Built ${routes.length} pages at ${origin.origin}${base}`);
+console.log(`Built ${routes.length} portable pages; canonical URL ${origin.origin}${base}`);

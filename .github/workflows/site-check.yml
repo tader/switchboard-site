@@ -24,18 +24,11 @@ jobs:
         run: npm run refresh
         env:
           GH_TOKEN: ${{ github.token }}
-      - name: Verify domain root override
-        run: npm run build && npm run check
-        env:
-          SITE_ORIGIN: https://example.com
-          SITE_BASE_PATH: /
-      - name: Verify project base path
+      - name: Build once and verify both mount points
         run: npm run build && npm run check
         env:
           SITE_ORIGIN: https://tader.github.io
           SITE_BASE_PATH: /switchboard-site/
-      - name: Build production artifact
-        run: npm run build
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: reviewed-site-candidate
