@@ -6,37 +6,39 @@ description: Run Switchboard with Docker Compose and update by changing the imag
 
 # Install with Docker Compose
 
-You need Docker Engine with the Compose plugin, or Docker Desktop. The Compose setup runs only the Switchboard application; it does not install an updater or require Docker socket access.
+Use Docker Desktop or Docker Engine with the Compose plugin. The same two files work on amd64 and arm64.
 
-## Download a release bundle
+## Download the Compose files
 
-Download the latest release bundle from [Switchboard releases](https://github.com/tader/switchboard/releases). Extract it into a folder Docker can access. The bundle includes a `.env` file with the matching image tag. Keep the `.env` file beside `compose.yaml`.
+In an empty folder, download [`compose.yaml`](https://raw.githubusercontent.com/tader/switchboard/main/distribution/compose/compose.yaml) and [`.env.example`](https://raw.githubusercontent.com/tader/switchboard/main/distribution/compose/.env.example), then copy `.env.example` to `.env`.
+
+```sh
+curl -fsSLO https://raw.githubusercontent.com/tader/switchboard/main/distribution/compose/compose.yaml
+curl -fsSLO https://raw.githubusercontent.com/tader/switchboard/main/distribution/compose/.env.example
+cp .env.example .env
+```
 
 ## Start the stack
 
-The default configuration binds port 8770 to host loopback only.
+Run these commands in the same folder.
 
 ```sh
 docker compose up -d
 docker compose logs switchboard
 ```
 
-Open the one-time setup link in the application logs. Create the first administrator username and password. The local console is at `http://127.0.0.1:8770`. Keep setup links private.
+Open the one-time link in the logs to set the administrator password. Keep the link private. By default, the console is available only on the Docker host at `http://127.0.0.1:8770`.
 
 ## Update Switchboard
 
-Change `SWITCHBOARD_IMAGE` in `.env` to the version you want, then pull and recreate the application:
+By default, `SWITCHBOARD_IMAGE` in `.env` uses the [latest stable release](https://github.com/tader/switchboard/releases/latest). To pin a version, replace `latest` with a [release number](https://github.com/tader/switchboard/releases) without the leading `v`.
 
-```dotenv
-SWITCHBOARD_IMAGE=ghcr.io/tader/switchboard:1.2.3
-```
+Back up your data, then pull the image and restart Switchboard.
 
 ```sh
 docker compose pull switchboard
 docker compose up -d switchboard
 ```
-
-Check [Switchboard releases](https://github.com/tader/switchboard/releases) for available versions. The web console does not check or install container updates; changing the tag in `.env` from the Docker host is the update mechanism. Back up your data before updating.
 
 ## Data and remote access
 
@@ -45,6 +47,8 @@ The named `app-data` volume contains the database, encryption key, installed plu
 For remote access, configure a TLS reverse proxy and set `SWITCHBOARD_PUBLIC_URL` in `.env` to its HTTPS origin. Do not expose the initial setup casually.
 
 ## Activity output previews
+
+Automatic preview storage starts with version `0.25.0-alpha.8`. The [Compose bundle for this prerelease](https://github.com/tader/switchboard/releases/download/v0.25.0-alpha.8/switchboard-compose-0.25.0-alpha.8.tar.gz) includes `compose.yaml` and a matching `.env` for a fresh installation.
 
 Switchboard prepares a separate named volume for encrypted previews. If you override the volume list, keep your existing `/data` mount and include `activity-previews:/activity-previews`. Check **Admin → Activity retention** after startup. The default retention period is four hours.
 

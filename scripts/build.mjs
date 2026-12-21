@@ -82,7 +82,7 @@ const installs = () =>
       "docker-compose",
       "Docker Compose",
       "Linux server or Docker Desktop",
-      "A persistent server with a separately managed updater.",
+      "Run Switchboard in one container with persistent storage.",
     ],
     [
       "source",
